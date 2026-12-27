@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", "Noto Sans Telugu", "Nirmala UI", ui-sans-serif, system-ui, sans-serif;
+  --color-navy-950: #071422;
+  --color-navy-900: #0c2340;
+  --color-navy-800: #143056;
+  --color-navy-700: #1c3f6e;
+  --color-mint-50: #eefbf4;
+  --color-mint-100: #d7f5e4;
+  --color-mint-500: #14915a;
+  --color-mint-600: #0f7a4b;
+  --color-mint-700: #0c623c;
+  --color-ink: #122033;
+  --color-paper: #f3f6fb;
+}
+
+html {
+  font-family: var(--font-sans);
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media (max-width: 767px) {
+  .responsive-table thead {
+    display: none;
+  }
+
+  .responsive-table tr {
+    display: block;
+    border-bottom: 1px solid #e2e8f0;
+    padding: 0.35rem 0;
+  }
+
+  .responsive-table td {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    border: 0;
+    text-align: right;
+  }
+
+  .responsive-table td::before {
+    content: attr(data-label);
+    flex: 0 0 42%;
+    color: #475569;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-align: left;
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+
+  .app-main {
+    padding-left: 0 !important;
+  }
+
+  body {
+    background: white;
+  }
+}
