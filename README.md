@@ -7,6 +7,9 @@ ShopMint is a simple, bilingual kirana store management application designed to 
 It provides an easy way to track customers, credit balances, repayments, sales, expenses and daily business performance.
 
 **Live Demo:** https://shopmint-9hkfdvpun-vaishnavicheera-06s-projects.vercel.app
+## Application Screenshot
+
+![ShopMint Dashboard](dashboard.png)
 
 ## The Problem
 
