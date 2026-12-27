@@ -9,7 +9,7 @@ It provides an easy way to track customers, credit balances, repayments, sales, 
 **Live Demo:** https://shopmint-9hkfdvpun-vaishnavicheera-06s-projects.vercel.app
 ## Application Screenshot
 
-![ShopMint Dashboard](dashboard.png)
+![ShopMint Dashboard](Dashboard.png)
 
 ## The Problem
 
